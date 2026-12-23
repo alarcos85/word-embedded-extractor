@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Editors and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+
+# Input documents and extraction output
+*_EXTRAIDO/
+*_EXTRAIDO_*/
+Archivos_recuperados/
+Objetos_originales/
+Imagenes_y_previsualizaciones/
+Flujos_OLE/
+Informe_extraccion.json
+Inventario_archivos.csv
+*.doc
+*.docx
+*.docm
+*.dotx
+*.dotm
+*.pdf
+*.vsd
+*.vsdx
+*.xls
+*.xlsx
+*.xlsm
+*.ppt
+*.pptx
+*.bin
+*.ole
+*.zip
